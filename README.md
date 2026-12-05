@@ -1,7 +1,12 @@
 # The World in One Day — Friday 4 December 2026
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/W4H1D1/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261204/W4H1D1/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+
 Entry for the make.fun bounty **"Sum up 4 December's world news in one
-image"** (`news-image-20261204`).
+image"** (`news-image-20261204`) — see the
+[bounty page on make.fun](https://make.fun/bounty/news-image-20261204).
 
 `main.py` (Python, standard library only) decodes `poster_b64.txt` —
 the exact poster PNG bytes held as base64 text, so the repository stays
